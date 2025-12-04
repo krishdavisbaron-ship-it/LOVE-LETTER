@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love Letter</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+            font-family: "Georgia", serif;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .letter {
+            background: white;
+            width: 65%;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.15);
+            animation: fadeIn 2s ease both;
+        }
+
+        h1 {
+            text-align: center;
+            color: #d63384;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        /* Floating hearts behind letter */
+        .floating-heart {
+            position: absolute;
+            color: rgba(255, 0, 102, 0.3);
+            font-size: 40px;
+            animation: floatUp 6s infinite ease-in;
+            bottom: -50px;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            30% { opacity: 1; }
+            100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* Button */
+        .love-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .love-btn {
+            background-color: #ff4d88;
+            padding: 12px 25px;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 18px;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .love-btn:hover {
+            background-color: #ff1a66;
+            transform: scale(1.1);
+        }
+
+        /* Fade in */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Beating heart inside letter */
+        .heart-beat {
+            text-align: center;
+            font-size: 40px;
+            color: #ff3366;
+            animation: beat 1s infinite alternate;
+        }
+
+        @keyframes beat {
+            from { transform: scale(1); }
+            to { transform: scale(1.3); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Floating hearts -->
+    <div class="floating-heart" style="left: 10%;">❤</div>
+    <div class="floating-heart" style="left: 30%; animation-delay: 1s;">❤</div>
+    <div class="floating-heart" style="left: 50%; animation-delay: 2s;">❤</div>
+    <div class="floating-heart" style="left: 70%; animation-delay: 0.5s;">❤</div>
+
+    <!-- Love letter -->
+    <div class="letter">
+        <h1>My Sweet sweet Hannah</h1>
+
+        <p>
+            Hi loveeee, Happy monthsary happy 1stmonthsary hehehe sorry latee 
+        </p>
+           thank youuuu for everydayy lovee iloveeyousomuch, sorry walang bebetime this past few days abala dine ehhee
+        <p>
+        </p>
+          happy 1stmonthsary mahal thank you sa pag intindi lalo na kapag magulo na hehe 
+          <p>
+            I am grateful for you coming back into my life again.
+          </p>
+          <p>
+            hinding hindi and never magsasawa sayo i love you always, i love you 3000
+          </p>
+          <p>
+            thank you din sa pagbigay ng chance para sa love na di nag work noon
+          </p>
+          <p>
+            Hindi lang talaga nag work noon siguro kasi di pa talaga yun yung right time para satin
+            pero look eto na yun heheheh nag matured na tayo parehas di totally pero eto na 
+            naniniwala ako na this time mag wwork na and syempre with god na, kahit 
+            parehas tayong hehe
+          </p>
+          <p>
+            i loveee youuu mahal
+          </p>
+          <p>
+           
+          </p>
+          <p>
+            i lovee you so much and happy monthsary!!
+          </p>
+        <div class="heart-beat">❤</div>
+
+        <div class="love-link">
+            <!-- CHOOSE ANY LINK YOU WANT -->
+            <a class="love-btn" href="https://youtu.be/qElBcxliN4M?si=IH8RwWHlTZqcJYmc" target="_blank">
+                My love for you💕
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
